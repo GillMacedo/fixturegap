@@ -1,0 +1,14 @@
+{
+  "name": "fixturegap-marketplace",
+  "description": "Marketplace for fixturegap, which lists the Go testdata files that no test opens or embeds.",
+  "owner": {
+    "name": "Giulliano Macedo"
+  },
+  "plugins": [
+    {
+      "name": "fixturegap",
+      "source": "./plugin",
+      "description": "Find Go testdata files no test reads: orphaned golden files, table cases a glob no longer matches, and files a filepath.Walk filter skips."
+    }
+  ]
+}
